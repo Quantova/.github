@@ -69,3 +69,15 @@ By contributing you agree that your contribution is licensed under the Apache Li
 ## 10. Conduct
 
 Everyone taking part follows CODE_OF_CONDUCT.md. Keep discussion respectful and focused on the work.
+
+## Merging
+
+Only Quantova maintainers merge. Automatic merging is disabled on every repository. No contribution reaches a protected branch without review and approval by a maintainer.
+
+## Security
+
+Never report a security weakness, and never submit a fix for one, in a public issue, discussion, or pull request. All security matters go through GitHub Private Vulnerability Reporting on the affected repository, under the Security tab. See SECURITY.md. A public submission that describes or fixes a security weakness is closed and locked on sight.
+
+## Security testing
+
+Security testing is permitted only against a build you run yourself in your own environment. Testing against the live Quantova network or any production system is never permitted.
