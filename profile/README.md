@@ -32,4 +32,10 @@ Q-Oracle is where a foreign chain is verified off the network and reduced to a p
 
 QCore is the client library that derives keys, builds and signs transactions, and communicates with a node over its gateway. A single Rust core provides the JavaScript and Python bindings, so every language derives identical addresses and produces identical signatures. The JavaScript package is published on npm as @quantovainc/qcore.
 
+## Security and assurance
+
+Security weaknesses are reported privately under the [vulnerability disclosure policy](https://github.com/Quantova/.github/blob/main/SECURITY.md), and Quantova runs a public bug bounty on HackenProof that rewards in scope findings. The response to a cryptographic incident is set out in the [incident response playbook](https://github.com/Quantova/.github/blob/main/INCIDENT-RESPONSE.md).
+
+Three properties are checked rather than asserted. Q-Crypto is validated against the official NIST ACVP known answer vectors. QORUS carries a machine checked TLA+ model of its safety and liveness. The Quantova-Chain build fails if any classical or elliptic curve crate reaches its dependency tree, enforced against the committed lockfile.
+
 Quantova is currently on testnet.
